@@ -1,0 +1,119 @@
+/* Base reset and typography */
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(to right, #f1f5f9, #e2e8f0);
+  color: #1f2937;
+}
+
+/* Dashboard layout */
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar navigation */
+.admin-nav {
+  width: 260px;
+  background: rgba(17, 24, 39, 0.95);
+  color: #fff;
+  padding: 2rem 1.5rem;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin-nav h2 {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #60a5fa;
+  letter-spacing: 0.5px;
+}
+
+.admin-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-nav li {
+  margin: 1.2rem 0;
+}
+
+.admin-nav a {
+  text-decoration: none;
+  color: #cbd5e1;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  display: block;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+}
+
+.admin-nav a:hover {
+  background-color: #334155;
+  color: #60a5fa;
+}
+
+/* Logout button */
+.logout-btn {
+  margin-top: 2rem;
+  padding: 0.7rem 1.2rem;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Main content area */
+.admin-content {
+  flex: 1;
+  padding: 2.5rem;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.04);
+  border-left: 1px solid #e5e7eb;
+}
+
+.admin-content h3 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+.admin-content p {
+  font-size: 1.05rem;
+  color: #475569;
+  margin-bottom: 2.5rem;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    flex-direction: column;
+  }
+
+  .admin-nav {
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .admin-content {
+    padding: 1.5rem;
+  }
+
+  .logout-btn {
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+}

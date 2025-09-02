@@ -43,7 +43,7 @@ exports.login = async (req, res) => {
     res.status(200).json({
       token,
       role: user.role,
-      username: user.username // ✅ Needed for frontend task fetching
+      username: user.username // Needed for frontend task fetching
     });
   } catch (err) {
     console.error('Login error:', err);
